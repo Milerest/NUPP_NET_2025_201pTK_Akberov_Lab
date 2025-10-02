@@ -1,0 +1,11 @@
+D:\UneversityShitFiles\NET\lab1\Animal.Common\bin\Debug\net8.0\Animal.Common.deps.json
+D:\UneversityShitFiles\NET\lab1\Animal.Common\bin\Debug\net8.0\Animal.Common.dll
+D:\UneversityShitFiles\NET\lab1\Animal.Common\bin\Debug\net8.0\Animal.Common.pdb
+D:\UneversityShitFiles\NET\lab1\Animal.Common\obj\Debug\net8.0\Animal.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\UneversityShitFiles\NET\lab1\Animal.Common\obj\Debug\net8.0\Animal.Common.AssemblyInfoInputs.cache
+D:\UneversityShitFiles\NET\lab1\Animal.Common\obj\Debug\net8.0\Animal.Common.AssemblyInfo.cs
+D:\UneversityShitFiles\NET\lab1\Animal.Common\obj\Debug\net8.0\Animal.Common.csproj.CoreCompileInputs.cache
+D:\UneversityShitFiles\NET\lab1\Animal.Common\obj\Debug\net8.0\Animal.Common.dll
+D:\UneversityShitFiles\NET\lab1\Animal.Common\obj\Debug\net8.0\refint\Animal.Common.dll
+D:\UneversityShitFiles\NET\lab1\Animal.Common\obj\Debug\net8.0\Animal.Common.pdb
+D:\UneversityShitFiles\NET\lab1\Animal.Common\obj\Debug\net8.0\ref\Animal.Common.dll
